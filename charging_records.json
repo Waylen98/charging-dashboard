@@ -502,5 +502,19 @@
     "platform": "莲城充电",
     "gun": "20240501040004-A枪",
     "start_time": "12:48:20"
+  },
+  {
+    "date": "2026-11-22",
+    "station": "莲城充电-风景园林二队超充站",
+    "kwh": 36.382,
+    "amount": 21.11,
+    "duration_min": 35,
+    "start_soc": 35,
+    "end_soc": 90,
+    "mileage": 9085,
+    "coupon": 0,
+    "platform": "莲城充电",
+    "gun": "20250101100001-7枪",
+    "start_time": "12:01:30"
   }
 ]

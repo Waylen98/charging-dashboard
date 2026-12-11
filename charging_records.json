@@ -516,5 +516,20 @@
     "platform": "莲城充电",
     "gun": "20250101100001-7枪",
     "start_time": "12:01:30"
+  },
+  {
+    "date": "2026-12-11",
+    "station": "长沙滨江金融中心 蔚来超充站",
+    "kwh": 15.515,
+    "amount": 22.2,
+    "duration_min": 11,
+    "start_soc": 15,
+    "end_soc": 38,
+    "mileage": 9337,
+    "coupon": 2,
+    "order_id": "823579313789803721",
+    "platform": "蔚来",
+    "gun": "NPC-NIO-44821f62-035fbff96",
+    "start_time": "19:50:23"
   }
 ]

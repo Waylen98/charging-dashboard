@@ -531,5 +531,20 @@
     "platform": "蔚来",
     "gun": "NPC-NIO-44821f62-035fbff96",
     "start_time": "19:50:23"
+  },
+  {
+    "date": "2026-12-12",
+    "station": "莲城充电-体育中心二期充电站",
+    "kwh": 49.571,
+    "amount": 27.26,
+    "duration_min": 49,
+    "start_soc": 17,
+    "end_soc": 99,
+    "mileage": 9396,
+    "coupon": 0,
+    "order_id": "20240701010011012026121212270523",
+    "platform": "莲城充电",
+    "gun": "20240701010011-A枪",
+    "start_time": "12:27:06"
   }
 ]

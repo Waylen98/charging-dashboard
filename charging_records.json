@@ -561,5 +561,19 @@
     "platform": "莲城充电",
     "gun": "20240701010010-A枪",
     "start_time": "18:03:42"
+  },
+  {
+    "date": "2026-12-20",
+    "station": "莲城充电-体育中心二期充电站",
+    "kwh": 37.831,
+    "amount": 32.91,
+    "duration_min": 35,
+    "start_soc": 23,
+    "end_soc": 81,
+    "mileage": 9862,
+    "coupon": 0,
+    "platform": "莲城充电",
+    "gun": "20240701010016-A枪",
+    "start_time": "10:57:25"
   }
 ]
